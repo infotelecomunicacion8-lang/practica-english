@@ -1,5 +1,7 @@
 import streamlit as st
 import random
+from gtts import gTTS
+import io
 
 st.set_page_config(page_title="Practica Inglés", page_icon="🇺🇸")
 st.title("🇺🇸 Practica Inglés - Español")
@@ -101,6 +103,13 @@ spanish_phrase = english_sentences[english_phrase]
 
 st.markdown("### En inglés:")
 st.markdown(f"## {english_phrase}")
+
+# SOLO ESTO ES NUEVO: botón para escuchar
+if st.button("🔊 Escuchar pronunciación", use_container_width=True):
+    tts = gTTS(text=english_phrase, lang='en')
+    sonido = io.BytesIO()
+    tts.write_to_fp(sonido)
+    st.audio(sonido, format='audio/mp3')
 
 if not st.session_state.show_answer:
     if st.button("Mostrar respuesta", use_container_width=True):
