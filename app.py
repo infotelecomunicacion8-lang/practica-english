@@ -5,7 +5,7 @@ import io
 
 st.set_page_config(page_title="Practica Inglés", page_icon="🇺🇸")
 st.markdown("<h1 style='font-size: 32px;'>🇺🇸 Practica Inglés - Español</h1>", unsafe_allow_html=True)
-st.write("Que significa la frase en inglés")
+st.write("Que significa la frase")
 
 english_sentences = {
     "I like to do things in my own way": "Me gusta hacer las cosas a mi manera",
