@@ -5,7 +5,7 @@ import io
 
 st.set_page_config(page_title="Practica Inglés", page_icon="🇺🇸")
 st.title("🇺🇸 Practica Inglés - Español")
-st.write("Te muestro una frase en inglés, tú la traduces en tu mente y después revelas la respuesta.")
+st.write("Que significa la frase en inglés")
 
 english_sentences = {
     "I like to do things in my own way": "Me gusta hacer las cosas a mi manera",
