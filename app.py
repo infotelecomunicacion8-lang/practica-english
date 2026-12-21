@@ -4,7 +4,7 @@ from gtts import gTTS
 import io
 
 st.set_page_config(page_title="Practica Inglés", page_icon="🇺🇸")
-st.title("🇺🇸 Practica Inglés - Español")
+st.markdown("<h1 style='font-size: 32px;'>🇺🇸 Practica Inglés - Español</h1>", unsafe_allow_html=True)
 st.write("Que significa la frase en inglés")
 
 english_sentences = {
