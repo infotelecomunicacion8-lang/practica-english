@@ -1,13 +1,12 @@
 import streamlit as st
-import google.generativeai as genai
+from google import genai
 
 st.title("Mi Chatbot 🤖")
 
-# Conectamos el cerebro
-genai.configure(api_key=st.secrets["GEMINI_API_KEY"])
-model = genai.GenerativeModel("gemini-2.5-flash")
+# Conectamos el cerebro nuevo
+client = genai.Client(api_key=st.secrets["GEMINI_API_KEY"])
 
-st.write("Hola señor, ya tengo cerebro. Pregúnteme lo que quiera.")
+st.write("Hola señor, ya tengo cerebro nuevo. Pregúnteme lo que quiera.")
 
 if "mensajes" not in st.session_state:
     st.session_state.mensajes = []
@@ -21,8 +20,9 @@ if pregunta := st.chat_input("Escríbame aquí..."):
 
     with st.chat_message("assistant"):
         with st.spinner("Estoy pensando..."):
-            respuesta = model.generate_content(
-                "Responde como un amigo chileno amable, respetuoso, que le dice señor al usuario, con humor suave y explicaciones simples. Pregunta: " + pregunta
+            respuesta = client.models.generate_content(
+                model="gemini-3-flash-preview",
+                contents="Responde como un amigo chileno amable, respetuoso, que le dice señor al usuario, con humor suave y explicaciones simples. Pregunta: " + pregunta
             )
             st.write(respuesta.text)
             st.session_state.mensajes.append({"quien": "assistant", "texto": respuesta.text})
