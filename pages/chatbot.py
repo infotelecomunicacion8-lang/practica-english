@@ -21,7 +21,7 @@ if pregunta := st.chat_input("Escríbame aquí..."):
     with st.chat_message("assistant"):
         with st.spinner("Estoy pensando..."):
             respuesta = client.models.generate_content(
-                model="gemini-3.8-flash",
+                model="gemini-2.5-flash-lite",
                 contents="Responde como un amigo chileno amable, respetuoso, que le dice señor al usuario, con humor suave y explicaciones simples. Pregunta: " + pregunta
             )
             st.write(respuesta.text)
