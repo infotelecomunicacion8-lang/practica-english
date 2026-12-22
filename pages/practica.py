@@ -121,5 +121,5 @@ else:
         st.session_state.show_answer = False
         st.rerun()
 
-
+st.page_link("app.py", label="⬅️ Volver a Inicio")
 st.page_link("pages/chatbot.py", label="Ir al Chatbot 🤖")
