@@ -5,7 +5,7 @@ st.title("Mi Chatbot 🤖")
 
 # Conectamos el cerebro
 genai.configure(api_key=st.secrets["GEMINI_API_KEY"])
-model = genai.GenerativeModel("gemini-2.0-flash")
+model = genai.GenerativeModel("gemini-2.5-flash")
 
 st.write("Hola señor, ya tengo cerebro. Pregúnteme lo que quiera.")
 
