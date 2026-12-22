@@ -120,3 +120,6 @@ else:
         st.session_state.current_english = random.choice(list(english_sentences.keys()))
         st.session_state.show_answer = False
         st.rerun()
+
+
+st.page_link("pages/chatbot.py", label="Ir al Chatbot 🤖")
