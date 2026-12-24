@@ -102,7 +102,7 @@ english_phrase = st.session_state.current_english
 spanish_phrase = english_sentences[english_phrase]
 
 st.markdown("### En inglés:")
-st.markdown(f"## {english_phrase}")
+st.markdown(f"### {english_phrase}")
 
 tts = gTTS(text=english_phrase, lang='en')
 sonido = io.BytesIO()
