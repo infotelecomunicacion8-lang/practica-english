@@ -3,7 +3,16 @@ import random
 from gtts import gTTS
 import io
 
-st.set_page_config(page_title="Practica Inglés", page_icon="🇺🇸")
+st.set_page_config(page_title="Practica Inglés", page_icon="🇺🇸", layout="wide")
+st.markdown("""
+<style>
+.block-container {
+    padding-top: 1rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+</style>
+""", unsafe_allow_html=True)
 st.markdown("<h1 style='font-size: 32px;'>🇺🇸 Practica Inglés - Español</h1>", unsafe_allow_html=True)
 st.write("Que significa la frase")
 
