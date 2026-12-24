@@ -114,7 +114,7 @@ if not st.session_state.show_answer:
         st.session_state.show_answer = True
         st.rerun()
 else:
-    st.markdown("### En español:")
+    st.markdown('<p style="font-size: 20px;">En español:</p>', unsafe_allow_html=True)
     st.success(f"### {spanish_phrase}")
     if st.button("Siguiente frase", use_container_width=True):
         st.session_state.current_english = random.choice(list(english_sentences.keys()))
